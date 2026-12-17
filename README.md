@@ -1,5 +1,8 @@
 # ESP32-S31 模块仓库
 
+> **文档更新（2026-12-17）**：模块三态状态、硬件表、目录映射见 [docs/STATUS.md](docs/STATUS.md)；安全、隐私与本地路径处理见 [docs/SECURITY_AND_PRIVACY.md](docs/SECURITY_AND_PRIVACY.md)。本次只修订文档，未移动任何文件，未修改源码/脚本/二进制。
+
+
 ESP32-S31 系列功能模块的**多模块汇总仓库**。一个模块一个目录，各自是独立的 ESP-IDF 工程，
 互不依赖、可单独编译烧录。
 
@@ -128,8 +131,8 @@ ESP32-S31-Modules/
 ## 4. 克隆与构建
 
 ```bat
-git clone https://github.com/WuJiapeng-dev/ESP32-S31-Modules.git
-cd ESP32-S31-Modules\麦克风\Onboard-Microphone-VSCode
+git clone https://github.com/WuJiapeng-dev/ESP32-S31-Module-Test.git
+cd ESP32-S31-Module-Test\麦克风\Onboard-Microphone-VSCode
 idf.py --preview set-target esp32s31
 idf.py --preview build
 idf.py --preview -p COMx flash monitor
@@ -190,3 +193,23 @@ refactor:      结构调整
 ## 8. 许可
 
 未声明。如需开源请自行添加 `LICENSE`。
+
+---
+
+## 9. 文档补充：补充模块与状态口径（2026-12-17）
+
+### 9.1 补充模块（原模块清单未列出）
+
+| 目录 | 模块名 | 功能 | 状态 |
+|---|---|---|---|
+| [`xiaozhi_ai/`](xiaozhi_ai/) | 小智 AI 语音对话 | INMP441 采集 → DeepSeek ASR → LLM → TTS → MAX98357；SoftAP 配网写 NVS | **部分实现：代码完整，但本机未跑完编译、未生成 bin、未烧录、未实测**，见 `xiaozhi_ai/COMPILE_NOTES.md` |
+
+### 9.2 状态口径
+
+- **已实现**：有代码入口，并有编译、自动测试或实测记录。当前仅 `tools/ai连接网址` 公网演示站点有完整验证记录。
+- **部分实现**：代码在，但缺硬件、编译、烧录或联调中的至少一步（见 `docs/STATUS.md` 表）。
+- **计划中/待验证**：豆包 TTS 后端、云端 ASR 接入、域名绑定等。
+
+### 9.3 安全提醒
+
+`音色/` 与 `xiaozhi_ai/` 的配网热点 `kskbl-setup` 为空密码开放热点，网页接口无鉴权。在修复前请仅在可信环境开启设备配网，详细说明与建议见 [docs/SECURITY_AND_PRIVACY.md](docs/SECURITY_AND_PRIVACY.md)。

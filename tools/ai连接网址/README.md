@@ -3,7 +3,7 @@
 把 ESP32-S31 语音控制台发布成**一个网址**：浏览器打开即用，不需要任何本地文件、不需要装软件、不需要服务器。
 
 - 线上地址（免费、固定）：**https://wujiapeng-dev.github.io/ESP32-S31-Modules/**
-- 备用地址（平台临时域名）：`https://voice-console-26973.app.workbuddy.host/?sharecode=F7FSENPNAQ`
+- 备用地址（平台临时域名）：`https://（原临时平台链接已移除）`
 - 自定义域名（免费子域名，申请中）：`yueyueniao.is-a.dev` → PR [is-a-dev/register#62810](https://github.com/is-a-dev/register/pull/62810)
 
 ## 结构

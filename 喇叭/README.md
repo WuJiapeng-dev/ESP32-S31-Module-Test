@@ -182,7 +182,7 @@ idf.py --preview -p COMx flash
 
 | 项 | 结果 |
 |---|---|
-| 芯片 | `ESP32-S31 (revision v0.0)` / MAC `1c:29:04:d0:40:52` |
+| 芯片 | `ESP32-S31 (revision v0.0)` / MAC `xx:xx:xx:xx:xx:xx` |
 | `bootloader.bin` @ `0x2000` | No changed sectors found，verified |
 | `partition-table.bin` @ `0x8000` | No changed sectors found，verified |
 | `laba_s31_tts.bin` @ `0x10000` | 866672 bytes 写入，Hash of data verified |

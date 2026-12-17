@@ -191,7 +191,7 @@ Connected to ESP32-S31 on COM8:
 Chip type:          ESP32-S31 (revision v0.0)
 Features:           Wi-Fi 6, BT 5.4 (LE), IEEE802.15.4, Dual Core + LP Core, 300MHz
 Crystal frequency:  40MHz
-MAC:                1c:29:04:d0:40:52
+MAC:                xx:xx:xx:xx:xx:xx
 
 Writing 'bootloader/bootloader.bin' at 0x00002000...      verified
 Writing 'partition_table/partition-table.bin' at 0x00008000... verified
